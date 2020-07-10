@@ -52,3 +52,8 @@
 ![image](https://user-images.githubusercontent.com/62327341/87158163-81425d00-c2e9-11ea-8662-9bd197d4cc81.png)
 
 berikut gambar di atas adalah tampilan baru setelah melakukan login dan nantinya ketika kita klik Logout akan kembali ke tampilan login semula.
+
+11. Dan berikut ini apa bila kita melakukan kesalahn pada login.
+     
+        pertama ketika kita login tetapi belum memasukan email dan password maka akan keluar keterangan nda belum memasukan email dan password
+![image](https://user-images.githubusercontent.com/62327341/87158593-2eb57080-c2ea-11ea-8643-5f76c2a3aeac.png)
