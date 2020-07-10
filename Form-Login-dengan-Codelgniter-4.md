@@ -21,7 +21,7 @@
 
 ![user php](https://user-images.githubusercontent.com/62327341/87154518-94522e80-c2e3-11ea-9a2b-6c7a91b79655.png)
 
-6. Setelah kita membuat controllernya kita buka folder view untuk tampilan pada loginnya sekrang kita buat file baru dalam view dengan nama user_form.php dan user_view.php yang nantinya berguna untuk membuat tampilan tersebut
+6. Setelah kita membuat controllernya kita buka folder view untuk tampilan pada loginnya sekrang kita buat file baru dalam view dengan nama user_form.php dan user_view.php yang nantinya berguna untuk membuat tampilan tersebut.
 
       Pertama kita buat file user_form.php untuk tampilan pada loginnya
 ![user form 1](https://user-images.githubusercontent.com/62327341/87155364-08410680-c2e5-11ea-811e-c7a66aa9a318.png)
@@ -30,5 +30,15 @@
       Setelah itu kita buat file user_view.php untuk tampilan pada Home setelah melakukan login
 ![user view](https://user-images.githubusercontent.com/62327341/87155948-0fb4df80-c2e6-11ea-9f66-473f42c84b6e.png)
 
-7. Selanjutnya buka folder models dan buat file M_user untuk membuat modelling pada email dan password pada login form nanti
+7. Selanjutnya buka folder models dan buat file M_user untuk membuat modelling pada email dan password pada login form nanti.
 ![m_user](https://user-images.githubusercontent.com/62327341/87156249-95388f80-c2e6-11ea-8ad7-80c83726c9ab.png)
+
+8. Setelah semua komponen sudah terbuat kita kita coba jalankan tetapi sebelum di jalankan jangan lupa untuk mengaktifkan XAMPP, setelah XAMPP sudah berjalan kita buka folder project tersebut lalu kita mengaktifkan servernya terlebih dahulu dengan menggunakan CMD dan masuk ke direktory project tersebut.
+
+       dengan perintah CMD c:/xampp/php/php spark serve lalu akan muncul localhost project tersebut
+
+![cmd](https://user-images.githubusercontent.com/62327341/87157345-54417a80-c2e8-11ea-9227-65ce6282ecfc.png)
+
+9. Setelah itu kita copy aj ya locallhostya ke crome lalu kita buka dengan menambahkan /login pada locallhost tersebut yg nantinya akan langsung muncul tampila login.
+
+![image](https://user-images.githubusercontent.com/62327341/87157573-abdfe600-c2e8-11ea-8f29-8ad2c61293f9.png)
