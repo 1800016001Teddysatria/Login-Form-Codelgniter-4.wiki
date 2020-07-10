@@ -29,3 +29,6 @@
 
       Setelah itu kita buat file user_view.php untuk tampilan pada Home setelah melakukan login
 ![user view](https://user-images.githubusercontent.com/62327341/87155948-0fb4df80-c2e6-11ea-9f66-473f42c84b6e.png)
+
+7. Selanjutnya buka folder models dan buat file M_user untuk membuat modelling pada email dan password pada login form nanti
+![m_user](https://user-images.githubusercontent.com/62327341/87156249-95388f80-c2e6-11ea-8ad7-80c83726c9ab.png)
