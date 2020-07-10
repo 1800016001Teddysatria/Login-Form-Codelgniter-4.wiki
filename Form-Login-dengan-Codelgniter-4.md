@@ -14,9 +14,15 @@
 
 5. Setelah itu kita buka file controllers lalu kita buat file baru dengan nama login.php dan user.php yang berguna untuk mengontrol tampilan login tersebut tersebut.
 
-      Kemudian kita tulisakan scrip seperti di bawah pada file login.php untuk mengontrol tampilan pada login.
+      Kemudian kita tulisakan scrip seperti di bawah pada file login.php untuk mengontrol apakah ada kesalan pada username/password pada login.
 ![login php](https://user-images.githubusercontent.com/62327341/87153812-42f56f80-c2e2-11ea-9245-d28a4f5640a6.png)
      
       Setelah itu kita buka file user.php dan kita tuliskan scrip ini untuk mengontrol pada login kalau belom memasukan email dan password
 
 ![user php](https://user-images.githubusercontent.com/62327341/87154518-94522e80-c2e3-11ea-9a2b-6c7a91b79655.png)
+
+6. Setelah kita membuat controllernya kita buka folder view untuk tampilan pada loginnya sekrang kita buat file baru dalam view dengan nama user_form.php dan user_view.php yang nantinya berguna untuk membuat tampilan tersebut
+
+      Pertama kita buat file user_form.php untu tampilan pada loginnya
+![user form 1](https://user-images.githubusercontent.com/62327341/87155364-08410680-c2e5-11ea-811e-c7a66aa9a318.png)
+![user form 2](https://user-images.githubusercontent.com/62327341/87155481-39213b80-c2e5-11ea-9be2-22e047a56a2a.png)
