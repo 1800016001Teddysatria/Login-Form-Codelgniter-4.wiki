@@ -39,6 +39,16 @@
 
 ![cmd](https://user-images.githubusercontent.com/62327341/87157345-54417a80-c2e8-11ea-9227-65ce6282ecfc.png)
 
-9. Setelah itu kita copy aj ya locallhostya ke crome lalu kita buka dengan menambahkan /login pada locallhost tersebut yg nantinya akan langsung muncul tampila login.
+9. Setelah itu kita copy aj ya locallhostya ke crome lalu kita buka dengan menambahkan /login pada locallhost tersebut yang nantinya akan langsung muncul tampilan login seperti gambar di bawah.
 
 ![image](https://user-images.githubusercontent.com/62327341/87157573-abdfe600-c2e8-11ea-8f29-8ad2c61293f9.png)
+
+10. Setelah itu kita coba langsung login dengan menggunkan tabel user yang telah kita buat tadi dengan menggunakan salah satu username/email dan password, sebagai contoh saya memasukan email teddy@gmail.com dan password tdy sesuai dengan tabel user yang telash di buat.
+
+       langsung saja saya memasukan email dan password
+![image](https://user-images.githubusercontent.com/62327341/87158065-5bb55380-c2e9-11ea-901d-203cf6d0471d.png)
+
+       setelah kita memasukan username/email dan password kita klik login  lalu akan menghasilkan tampilan baru
+![image](https://user-images.githubusercontent.com/62327341/87158163-81425d00-c2e9-11ea-8662-9bd197d4cc81.png)
+
+berikut gambar di atas adalah tampilan baru setelah melakukan login dan nantinya ketika kita klik Logout akan kembali ke tampilan login semula.
