@@ -7,4 +7,7 @@
 3. Sesudah Membuat database seperti diatas lalu kita membuat usernamenya atau emailnya dan password pada tabel databasenya untuk bisa login
 
 ![isi table](https://user-images.githubusercontent.com/62327341/87152240-8d292180-c2df-11ea-98dd-63aa72324ff4.png)
-4. 
+
+4. Ketika sesudah membuat databasenya kita koneksikan ke codeligniternya dengan membuka file app terus config dan cari file database.php lalu kita masukan nama file databasenya ke file tersebut seperti contoh di bawah.
+
+![db](https://user-images.githubusercontent.com/62327341/87152907-c1511200-c2e0-11ea-80ee-438c9f73d488.png)
