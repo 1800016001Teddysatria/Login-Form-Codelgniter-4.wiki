@@ -8,6 +8,10 @@
 
 ![isi table](https://user-images.githubusercontent.com/62327341/87152240-8d292180-c2df-11ea-98dd-63aa72324ff4.png)
 
-4. Ketika sesudah membuat databasenya kita koneksikan ke codeligniternya dengan membuka file app terus config dan cari file database.php lalu kita masukan nama file databasenya ke file tersebut seperti contoh di bawah.
+4. Ketika sesudah membuat databasenya kita koneksikan ke codeligniternya dengan membuka file app terus config dan cari file database.php lalu kita masukan nama file databasenya ke file untuk membuka file tersebut di sini saya menggunakan Visul Studio Code untuk menulis atau mengedit scrip pada program.
 
 ![db](https://user-images.githubusercontent.com/62327341/87152907-c1511200-c2e0-11ea-80ee-438c9f73d488.png)
+
+5. Setelah itu kita buka file controllers lalu kita buat file baru dengan nama login.php dan user.php yang berguna untuk mengontrol tampilan login tersebut tersebut.
+      Kemudian kita tulisakan scrip seperti di bawah pada file login.php untuk mengontrol tampilan pada login.
+![login php](https://user-images.githubusercontent.com/62327341/87153812-42f56f80-c2e2-11ea-9245-d28a4f5640a6.png)
