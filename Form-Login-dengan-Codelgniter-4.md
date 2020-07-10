@@ -61,8 +61,8 @@ berikut gambar di atas adalah tampilan baru setelah melakukan login dan nantinya
 ![image](https://user-images.githubusercontent.com/62327341/87158593-2eb57080-c2ea-11ea-8643-5f76c2a3aeac.png)
 
         kedua ketika kita melakukan kesalahan dalam penulisan username/email dan password pada saat login maka akan muncul keterangan Warning username/email dan password anda salah
+![image](https://user-images.githubusercontent.com/62327341/87159718-fadb4a80-c2eb-11ea-8c5d-c3a7b2be4742.png)
 
-![image](https://user-images.githubusercontent.com/62327341/87158948-b602e400-c2ea-11ea-936a-f9db5ebd569d.png)
 
 
 **DEMIKIAN LAPORAN CODELIGNITER 4 DARI SAYA TEDDY SATRIA NIM 1800016001 BILA ADA KESALAHAN MOHON MAAF PADA ALLAH SAYA MOHON AMPUN WASALLAMUALAIKUM WR.WB**
