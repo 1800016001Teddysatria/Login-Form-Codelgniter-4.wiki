@@ -16,3 +16,7 @@
 
       Kemudian kita tulisakan scrip seperti di bawah pada file login.php untuk mengontrol tampilan pada login.
 ![login php](https://user-images.githubusercontent.com/62327341/87153812-42f56f80-c2e2-11ea-9245-d28a4f5640a6.png)
+     
+      Setelah itu kita buka file user.php dan kita tuliskan scrip ini untuk mengontrol pada login kalau belom memasukan email dan password
+
+![user php](https://user-images.githubusercontent.com/62327341/87154518-94522e80-c2e3-11ea-9a2b-6c7a91b79655.png)
