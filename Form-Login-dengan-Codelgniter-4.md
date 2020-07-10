@@ -5,5 +5,6 @@
 2. Lalu kita buat Database untuk penggunaan codeligniternya yang berfungsi nantinya untuk membuat atau menampung user/nama emailnya dan password pada login form, disini saya membuat databasenya dengan nama PRAKTIKUM  
 ![database](https://user-images.githubusercontent.com/62327341/87151483-20615780-c2de-11ea-8cfc-2a9edc3ed10a.png)
 3. Sesudah Membuat database seperti diatas lalu kita membuat usernamenya atau emailnya dan password pada tabel databasenya untuk bisa login
+
 ![isi table](https://user-images.githubusercontent.com/62327341/87152240-8d292180-c2df-11ea-98dd-63aa72324ff4.png)
 4. 
