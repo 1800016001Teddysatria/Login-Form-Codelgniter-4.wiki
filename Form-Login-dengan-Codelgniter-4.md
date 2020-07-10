@@ -23,6 +23,9 @@
 
 6. Setelah kita membuat controllernya kita buka folder view untuk tampilan pada loginnya sekrang kita buat file baru dalam view dengan nama user_form.php dan user_view.php yang nantinya berguna untuk membuat tampilan tersebut
 
-      Pertama kita buat file user_form.php untu tampilan pada loginnya
+      Pertama kita buat file user_form.php untuk tampilan pada loginnya
 ![user form 1](https://user-images.githubusercontent.com/62327341/87155364-08410680-c2e5-11ea-811e-c7a66aa9a318.png)
 ![user form 2](https://user-images.githubusercontent.com/62327341/87155481-39213b80-c2e5-11ea-9be2-22e047a56a2a.png)
+
+      Setelah itu kita buat file user_view.php untuk tampilan pada Home setelah melakukan login
+![user view](https://user-images.githubusercontent.com/62327341/87155948-0fb4df80-c2e6-11ea-9f66-473f42c84b6e.png)
